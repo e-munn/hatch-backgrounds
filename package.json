@@ -1,0 +1,28 @@
+{
+  "name": "hatch-backgrounds",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 5176",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 5176",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "16.4.5",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "@base-ui/react": "1.9.0",
+    "class-variance-authority": "0.7.1",
+    "cn": "0.5.2"
+  },
+  "devDependencies": {
+    "@types/node": "20.19.27",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "typescript": "5.9.3",
+    "@tailwindcss/postcss": "4.3.5",
+    "tailwindcss": "4.3.5"
+  },
+  "description": "Hatch Backgrounds: CSS patterns and a few shadcn component examples."
+}

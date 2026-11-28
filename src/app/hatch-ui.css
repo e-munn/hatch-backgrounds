@@ -1,0 +1,23 @@
+/* Depth: the face sits up and left; the hatched edge right and below is its depth, like shading in a drawing.
+   Set --depth to change it (5px by default). */
+[class].hatch-depth {
+  border-style: solid;
+  border-color: transparent;
+  border-width: 0 var(--depth, 5px) var(--depth, 5px) 0;
+  background: linear-gradient(var(--background), var(--background)) padding-box, var(--hatch-bg) border-box;
+  box-shadow: inset 0 0 0 1px color-mix(in oklch, var(--foreground) 70%, transparent);
+}
+/* No press movement: the face stays put. */
+[data-slot="button"].hatch-depth:active { translate: none; }
+
+/* Swatch: a legend chip. The badge stays clear; the hatch sits in a small square before the label. */
+[class].hatch-swatch { background: none; gap: 6px; padding-left: 4px; }
+.hatch-swatch::before {
+  content: "";
+  width: 12px;
+  height: 12px;
+  border: 1px solid color-mix(in oklch, var(--foreground) 60%, transparent);
+  border-radius: 2px;
+  background: var(--hatch-bg);
+}
+
